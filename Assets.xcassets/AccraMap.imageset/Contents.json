@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "accra_map.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
